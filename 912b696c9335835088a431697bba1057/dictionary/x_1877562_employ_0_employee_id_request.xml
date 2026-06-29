@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="fd7be1ac9335835088a431697bba10b7" label="Employee ID Request" max_length="40" name="x_1877562_employ_0_employee_id_request" type="collection">
+        <element choice="3" label="Reason" max_length="40" name="reason" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Lost Card" sequence="2" value="lost_card"/>
+                <element inactive_on_update="false" label="Damaged Card" sequence="3" value="damaged_card"/>
+                <element inactive_on_update="false" label="Replacement" sequence="1" value="replacement"/>
+                <element inactive_on_update="false" label="New Card" sequence="0" value="new_card"/>
+            </choice>
+        </element>
+        <element label="Employee Name" max_length="40" name="employee_name" type="string"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="1" value="pending_approval"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="Completed" sequence="4" value="completed"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+            </choice>
+        </element>
+        <element choice="3" label="Department" max_length="40" name="department" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Admin" sequence="4" value="admin"/>
+                <element inactive_on_update="false" label="Finance" sequence="2" value="finance"/>
+                <element inactive_on_update="false" label="Marketing" sequence="3" value="marketing"/>
+                <element inactive_on_update="false" label="HR" sequence="1" value="hr"/>
+                <element inactive_on_update="false" label="IT" sequence="0" value="it"/>
+            </choice>
+        </element>
+        <element choice="3" label="Manager Approval" max_length="40" name="manager_approval" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="1" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+            </choice>
+        </element>
+    </element>
+</database>

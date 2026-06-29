@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Department">99bfede09375835088a431697bba103a</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-27 10:31:26</sys_created_on>
+        <sys_id>2ba071689375835088a431697bba103b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IT</sys_name>
+        <sys_package display_value="Employee ID Card Request" source="x_1877562_employ_0">912b696c9335835088a431697bba1057</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee ID Card Request">912b696c9335835088a431697bba1057</sys_scope>
+        <sys_update_name>question_choice_2ba071689375835088a431697bba103b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-27 10:31:26</sys_updated_on>
+        <text>IT</text>
+        <value>it</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=2ba071689375835088a431697bba103b"/>
+</record_update>
